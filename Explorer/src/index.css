@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 0;
+}
+
+.heading span {
+  color: #8b6cf6;
+}
+
+.plan {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #ddd;
+  padding: 30px 0;
+}
+
+.features {
+  width: 30%;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+}
+
+.check {
+  color: green;
+  font-weight: bold;
+}
+
+.btn {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #d0d6e0;
+  color: #6a5acd;
+  font-size: 16px;
+}
+
+.primary {
+  background: #8b6cf6;
+  color: white;
+}
